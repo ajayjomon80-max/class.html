@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Porche</title>
+</head>
+<body>
+<h1> HTML Task </h1>
+<h2>Date 08.12.2026</h2>
+<h3>Task:class activities </h3>
+<hr>
+<h1 style="color:blue;">Porche</h1>
+<p align="left">Porsche 911: The brand’s flagship rear-engine sports car (typically 2+2 seating). It ranges from everyday Carrera models to all-wheel-drive Turbo/Turbo S supercars and high-revving, 
+track-focused GT3 and GT3 RS trims
+</p>
+<p style="text-align: left; color: green;">Porsche 718 Cayman and 718 Boxster: Two-seat, mid-engine sports cars built for sharp balance and agility. The Cayman is a fixed-roof coupe, while the Boxster is 
+a convertible roadster. Trims span base and S models up to naturally aspirated flat-six GTS 4.0 and track-oriented GT4 RS / Spyder RS variants
+</p>
+<p style="text-align: center; color: yellow;">Porsche Panamera: A large four-door fastback that blends sports-car handling with long-distance comfort for four. Available in gasoline and E-Hybrid 
+plug-in hybrid powertrains, including high-output trims
+</p>
+<p style="text-align: right; color: red;">Porsche Macan: A compact five-seat SUV known for sporty, agile handling in daily driving. It spans gasoline models as well as a dedicated electric generation across
+multiple power output
+</p>
+<ol>
+<li>Porsche 718 Cayman </li>
+<li>Porsche Panamera </li>
+<ol type= "I">
+    <li>4 / 4S: Indicates all-wheel drive (4), or all-wheel drive     paired with an S performance step-up</li>
+    <li>GTS (Gran Turismo Sport): Blends sporty tuning, sharper   dynamics, and distinctive styling for an enthusiast-focused daily drive </li>
+     <ol type="i">
+     <li>GTS (Gran Turismo Sport): Blends sporty tuning, sharper dynamics, and distinctive styling for an enthusiast-focused daily drive</li>
+     <li>GT and  RS: Track-oriented builds (GT3, GT4) and extreme motorsport-inspired versions (RS / Racing Sport) focused on downforce, lightweighting, and track speed.</li>
+     </ol>
+    </ol>
+   </ol>
+<ul>
+<li>Macan </li>
+<li>Taycan </li>
+<ul type= "circles">
+    <li>The Porsche Taycan is a battery electric luxury sports sedan and shooting brake car produced by German automobile manufacturer Porsche</li>
+    <li>The Porsche Macan is a compact luxury crossover SUV produced by German manufacturer Porsche since 2014 </li>
+     <ul type="square">
+     <li>S: Steps up power, braking, and chassis performance over the base model.</li>
+     <li>Turbo / Turbo S: High-performance flagship trims (used even on electric models as a performance tier, not just a turbocharger label).</li>
+     </ul>
+    </ul>
+   </ul>
+</body>
+</html>
