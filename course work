@@ -45,5 +45,23 @@ multiple power output
      </ul>
     </ul>
    </ul>
+<table border=1>
+   <caption>Table Caption</caption>
+   <tr>
+      <th>Model</th>
+      <th>Powetrain</th>
+</tr>
+<tr> 
+     <td>718 cayman</td>
+     <td>Fuel consumption combined: 9.7 – 8.9 l/100 km, CO2- emissions combined (WLTP): 220 – 201 g/km</td>
+
+</tr>
+<tr>
+    <td>panamera</td>
+    <td>Acceleration 0 - 100 km/h with Sport Chrono Package,5.1 s,
+Power (kW) / Power (PS),260 kW / 353 PS,Top speed
+272 km/h</td>
+</tr>
+</table>
 </body>
 </html>
